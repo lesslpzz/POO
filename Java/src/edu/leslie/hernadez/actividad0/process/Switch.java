@@ -1,4 +1,4 @@
-package edu.leslie.hernadez.actividad1.process;
+package edu.leslie.hernadez.actividad0.process;
 
 public class Switch {
 
@@ -7,10 +7,8 @@ public class Switch {
     public void prenderSwitch(){
         this.isOn = true;
     }
-    public void apagarSwitch(){
-        this.isOn = false;
 
-    }
+    private void apagarSwitch(){this.isOn = false; }
 
     public boolean isOn(){
         return this.isOn;
